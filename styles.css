@@ -389,7 +389,7 @@ header nav ul li a:hover {
 /* *** COLOQUE AQUI O CAMINHO DA IMAGEM 1 (Lixeira Inteligente) *** */
 /* -------------------------------------------------------------------- */
 .img-lixeira-seletiva {
-    background-image: url('imagens/lixeira\ inteligente.jpg'); 
+    background-image: url('./imagens/lixeira\ inteligente.jpg'); 
     background-color: #007bff; /* Fallback */
 }
 
@@ -397,7 +397,7 @@ header nav ul li a:hover {
 /* *** COLOQUE AQUI O CAMINHO DA IMAGEM 2 (Lixeira Comum) *** */
 /* -------------------------------------------------------------------- */
 .img-reciclado {
-    background-image: url('imagens/lixeira\ comum.jpg');
+    background-image: url('./imagens/lixeira\ comum.jpg');
     background-color: #28a745; /* Fallback */
 }
 
